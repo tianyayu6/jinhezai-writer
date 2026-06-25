@@ -1,0 +1,4 @@
+interface:
+  display_name: "今何在写作"
+  short_description: "原创中文幻想写作的宿命感、反英雄、神话新编与场景改稿工作流"
+  default_prompt: "Use $jinhezai-writer to draft an original Chinese fantasy scene with tragic tension and mythic pressure."

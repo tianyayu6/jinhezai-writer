@@ -1,0 +1,4 @@
+references/sources/books/*
+references/sources/articles/*
+*.epub
+*.txt
